@@ -1,0 +1,109 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient like Win7 desktop -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e4877"/>
+      <stop offset="50%" style="stop-color:#4585b5"/>
+      <stop offset="100%" style="stop-color:#1e4877"/>
+    </linearGradient>
+    <linearGradient id="titlebarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8dcf0"/>
+      <stop offset="50%" style="stop-color:#a0bee0"/>
+      <stop offset="51%" style="stop-color:#82a5d2"/>
+      <stop offset="100%" style="stop-color:#9bb9dc"/>
+    </linearGradient>
+    <linearGradient id="buttonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8e0f0"/>
+      <stop offset="45%" style="stop-color:#a8d0ec"/>
+      <stop offset="46%" style="stop-color:#90c4e8"/>
+      <stop offset="100%" style="stop-color:#a8d0ec"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+
+  <!-- Window frame -->
+  <g transform="translate(100, 80)">
+    <!-- Window shadow -->
+    <rect x="5" y="5" width="1000" height="470" rx="6" fill="rgba(0,0,0,0.3)"/>
+
+    <!-- Window border -->
+    <rect width="1000" height="470" rx="6" fill="#f0f0f0" stroke="rgba(0,0,0,0.5)" stroke-width="1"/>
+
+    <!-- Title bar -->
+    <rect width="1000" height="32" rx="6" fill="url(#titlebarGrad)"/>
+    <rect y="26" width="1000" height="6" fill="url(#titlebarGrad)"/>
+
+    <!-- App icon in titlebar -->
+    <rect x="10" y="8" width="16" height="16" rx="2" fill="#3665a3"/>
+    <rect x="13" y="11" width="10" height="1.5" fill="white"/>
+    <rect x="13" y="14" width="10" height="1.5" fill="white"/>
+    <rect x="13" y="17" width="6" height="1.5" fill="white"/>
+
+    <!-- Title text -->
+    <text x="35" y="22" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1a1a1a">Cheat Sheet Generator</text>
+
+    <!-- Window content background -->
+    <rect y="32" width="1000" height="438" fill="#f0f0f0"/>
+
+    <!-- Sidebar -->
+    <rect y="32" width="280" height="438" fill="#fafbfc"/>
+    <line x1="280" y1="32" x2="280" y2="470" stroke="#c5ccd4" stroke-width="1"/>
+
+    <!-- Input box in sidebar -->
+    <rect x="15" y="50" width="250" height="120" fill="white" stroke="#7f9db9" stroke-width="1"/>
+    <text x="25" y="75" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">Paste your notes here...</text>
+    <text x="25" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666"># Heading 1</text>
+    <text x="25" y="109" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">## Heading 2</text>
+    <text x="25" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">- Bullet points</text>
+    <text x="25" y="143" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666">**bold** *italic*</text>
+
+    <!-- Layout options label -->
+    <text x="15" y="195" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1a4f8b">Layout Options</text>
+
+    <!-- Toggle buttons -->
+    <g transform="translate(15, 205)">
+      <rect width="60" height="22" fill="#c8e4f4" stroke="#8c8c8c"/>
+      <text x="30" y="15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#000">Letter</text>
+      <rect x="60" width="50" height="22" fill="#f5f5f5" stroke="#8c8c8c"/>
+      <text x="85" y="15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#000">A4</text>
+      <rect x="110" width="50" height="22" fill="#f5f5f5" stroke="#8c8c8c"/>
+      <text x="135" y="15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#000">Legal</text>
+    </g>
+
+    <!-- Print button -->
+    <rect x="15" y="400" width="250" height="35" rx="3" fill="url(#buttonGrad)" stroke="#4080b0"/>
+    <text x="140" y="423" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#000">Print / Save as PDF</text>
+
+    <!-- Preview area -->
+    <rect x="295" y="50" width="690" height="400" fill="#808080"/>
+
+    <!-- Paper preview -->
+    <rect x="420" y="70" width="200" height="260" fill="white" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.3))"/>
+
+    <!-- Content lines on paper -->
+    <text x="435" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="bold" fill="#000">Chapter 1: Introduction</text>
+    <line x1="435" y1="100" x2="605" y2="100" stroke="#333" stroke-width="0.5"/>
+    <rect x="435" y="110" width="160" height="6" fill="#eee"/>
+    <rect x="435" y="120" width="140" height="6" fill="#eee"/>
+    <rect x="435" y="130" width="155" height="6" fill="#eee"/>
+    <text x="435" y="155" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="bold" fill="#000">Key Points:</text>
+    <circle cx="442" cy="168" r="2" fill="#333"/>
+    <rect x="450" y="165" width="120" height="5" fill="#eee"/>
+    <circle cx="442" cy="180" r="2" fill="#333"/>
+    <rect x="450" y="177" width="100" height="5" fill="#eee"/>
+    <circle cx="442" cy="192" r="2" fill="#333"/>
+    <rect x="450" y="189" width="130" height="5" fill="#eee"/>
+
+    <!-- Second column on paper -->
+    <text x="435" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="bold" fill="#000">Formulas:</text>
+    <rect x="435" y="228" width="80" height="20" rx="2" fill="#f5f5f5" stroke="#ddd"/>
+    <text x="445" y="242" font-family="Consolas, monospace" font-size="8" fill="#333">E = mc²</text>
+  </g>
+
+  <!-- Main title -->
+  <text x="600" y="590" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600" fill="white">
+    Create print-ready cheat sheets in seconds
+  </text>
+</svg>
